@@ -1,0 +1,67 @@
+[
+  { 
+    "numero": 1,
+    "enunciado": "Uma camiseta que normalmente custa R$ 150,00 está com um desconto de 20%. Qual será o valor final da camiseta?",
+    "alternativas": [
+      "R$100,00",
+      "R$110,00",
+      "R$120,00",
+      "R$130,00",
+      "R$140,00"
+    ],
+    "resposta_correta": 2,
+    "explicacao_imagem": "res://arts/explicacoes/modo_normal/01.jpg"
+  },
+  { 
+    "numero": 2,
+    "enunciado": "Um aluno obteve as seguintes notas em cinco avaliações: 6, 8, 7, 9 e 10. Qual é a média aritmética dessas notas?",
+    "alternativas": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "resposta_correta": 2,
+    "explicacao_imagem": "res://arts/explicacoes/modo_enem/02.jpg"
+  },
+  { 
+    "numero": 3,
+    "enunciado": "Um terreno retangular possui 12 metros de comprimento e 5 metros de largura. Qual é a área total desse terreno?",
+    "alternativas": [
+      "17m²",
+      "34m²",
+      "50m²",
+      "60m²",
+      "70m²"
+    ],
+    "resposta_correta": 3,
+    "explicacao_imagem": "res://arts/explicacoes/modo_normal/03.jpg"
+  },
+  { 
+    "numero": 4,
+    "enunciado": "Uma pessoa compra 4 cadernos em uma papelaria por R$ 32,00. Mantendo o mesmo preço unitário, quanto ela pagará por 7 cadernos?",
+    "alternativas": [
+      "R$48,00",
+      "R$52,00",
+      "R$56,00",
+      "R$60,00",
+      "R$64,00"
+    ],
+    "resposta_correta": 2,
+    "explicacao_imagem": "res://arts/explicacoes/modo_normal/04.jpg"
+  },
+  { 
+    "numero": 5,
+    "enunciado": "Considere a função f(x) = 3x + 2. Qual é o valor de f(4)?",
+    "alternativas": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "resposta_correta": 2,
+    "explicacao_imagem": "res://arts/explicacoes/modo_normal/05.jpg"
+  },
+]
