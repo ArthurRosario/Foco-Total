@@ -148,6 +148,7 @@ vertical_alignment = 1
 stream = ExtResource("7_135cf")
 
 [node name="explicacao" type="Control" parent="." unique_id=2108125261]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -165,7 +166,6 @@ grow_vertical = 2
 expand_mode = 1
 
 [node name="botao_voltar" type="TextureButton" parent="explicacao" unique_id=1981458604]
-visible = false
 custom_minimum_size = Vector2(400, 200)
 layout_mode = 0
 offset_left = 1504.0

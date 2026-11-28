@@ -3,6 +3,8 @@ extends Control
 signal proxima_pergunta_solicitada
 signal sair_solicitado
 
+const MENU_PRINCIPAL = "res://cenas/menu_principal.tscn" 
+
 @onready var fundo_escuro: ColorRect = $ColorRect
 @onready var arte_fundo: TextureRect = $TextureRect
 @onready var label_feedback: Label = $feedback
@@ -13,8 +15,8 @@ signal sair_solicitado
 @onready var botao_explicacao: BaseButton = $HBoxContainer/botao_explicacao
 @onready var botao_proxima: BaseButton = $HBoxContainer/botao_proxima
 
-@onready var painel_explicacao: Control = $"explicação"
-@onready var imagem_explicacao: TextureRect = $"explicação/TextureRect"
+@onready var painel_explicacao: Control = $"explicacao"
+@onready var imagem_explicacao: TextureRect = $"explicacao/TextureRect"
 @onready var botao_voltar: BaseButton = $"explicacao/botao_voltar"
 
 var _caminho_imagem: String = ""
@@ -94,4 +96,6 @@ func _on_botao_proxima_pressed() -> void:
 	proxima_pergunta_solicitada.emit()
 
 func _on_botao_sair_pressed() -> void:
-	sair_solicitado.emit()
+	get_tree().change_scene_to_file(MENU_PRINCIPAL)
+	
+	
