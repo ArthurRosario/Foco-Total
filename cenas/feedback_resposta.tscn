@@ -1,0 +1,194 @@
+[gd_scene format=3 uid="uid://16c6pchniuno"]
+
+[ext_resource type="Texture2D" uid="uid://c8gv4fiot3o75" path="res://Foco Total/asset5.png" id="1_dnwxi"]
+[ext_resource type="Script" uid="uid://c5yth4iv8mdbm" path="res://scripts/feedback_resposta.gd" id="1_lcco0"]
+[ext_resource type="FontFile" uid="uid://clx6ysijhnfrj" path="res://fonts/Cabin_Sketch/CabinSketch-Bold.ttf" id="2_d87xh"]
+[ext_resource type="FontFile" uid="uid://isfooq1a17ne" path="res://fonts/Nerko_One/NerkoOne-Regular.ttf" id="3_ulkig"]
+[ext_resource type="Texture2D" uid="uid://b42kllgsfgg3h" path="res://Foco Total/Botão1.png" id="4_ulkig"]
+[ext_resource type="Script" uid="uid://h0wnicyhhyh5" path="res://scripts/script_vbbotao.gd" id="5_lcco0"]
+[ext_resource type="AudioStream" uid="uid://b5pbkvjy21q8i" path="res://audio/audio_ui/click3.ogg" id="7_135cf"]
+
+[node name="feedback_resposta" type="Control" unique_id=353336640]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lcco0")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1871812646]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.49019608, 0.49019608, 0.49019608, 0.47058824)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1933114305]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -759.0
+offset_top = -468.0
+offset_right = 759.0
+offset_bottom = 468.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_dnwxi")
+expand_mode = 1
+
+[node name="feedback" type="Label" parent="." unique_id=1338184529]
+layout_mode = 0
+offset_left = 412.0
+offset_top = 221.0
+offset_right = 1391.0
+offset_bottom = 501.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_d87xh")
+theme_override_font_sizes/font_size = 100
+text = "ACERTOU/ERROU"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="tempo" type="Label" parent="." unique_id=319356800]
+layout_mode = 0
+offset_left = 412.0
+offset_top = 445.0
+offset_right = 1391.0
+offset_bottom = 725.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_ulkig")
+theme_override_font_sizes/font_size = 100
+text = "TEMPO: 12:30s"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1106864044]
+custom_minimum_size = Vector2(1234, 241)
+layout_mode = 0
+offset_left = 329.0
+offset_top = 725.0
+offset_right = 1563.0
+offset_bottom = 966.0
+
+[node name="botao_sair" type="TextureButton" parent="HBoxContainer" unique_id=1371191212]
+custom_minimum_size = Vector2(400, 200)
+layout_mode = 2
+texture_normal = ExtResource("4_ulkig")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("5_lcco0")
+
+[node name="Label" type="Label" parent="HBoxContainer/botao_sair" unique_id=27882629]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_ulkig")
+theme_override_font_sizes/font_size = 60
+text = "sair"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="HBoxContainer/botao_sair" unique_id=1162604576]
+stream = ExtResource("7_135cf")
+
+[node name="botao_explicacao" type="TextureButton" parent="HBoxContainer" unique_id=562108798]
+custom_minimum_size = Vector2(400, 200)
+layout_mode = 2
+texture_normal = ExtResource("4_ulkig")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("5_lcco0")
+
+[node name="Label" type="Label" parent="HBoxContainer/botao_explicacao" unique_id=590958598]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_ulkig")
+theme_override_font_sizes/font_size = 60
+text = "Explicação"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="HBoxContainer/botao_explicacao" unique_id=1151686077]
+stream = ExtResource("7_135cf")
+
+[node name="botao_proxima" type="TextureButton" parent="HBoxContainer" unique_id=555865027]
+custom_minimum_size = Vector2(400, 200)
+layout_mode = 2
+texture_normal = ExtResource("4_ulkig")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("5_lcco0")
+
+[node name="Label" type="Label" parent="HBoxContainer/botao_proxima" unique_id=1200073994]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_ulkig")
+theme_override_font_sizes/font_size = 60
+text = "Próxima
+Pergunta"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="HBoxContainer/botao_proxima" unique_id=342762620]
+stream = ExtResource("7_135cf")
+
+[node name="explicacao" type="Control" parent="." unique_id=2108125261]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="explicacao" unique_id=1153660445]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="botao_voltar" type="TextureButton" parent="explicacao" unique_id=1981458604]
+visible = false
+custom_minimum_size = Vector2(400, 200)
+layout_mode = 0
+offset_left = 1504.0
+offset_top = 856.0
+offset_right = 1904.0
+offset_bottom = 1056.0
+texture_normal = ExtResource("4_ulkig")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("5_lcco0")
+
+[node name="Label" type="Label" parent="explicacao/botao_voltar" unique_id=273078970]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_ulkig")
+theme_override_font_sizes/font_size = 60
+text = "sair"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="explicacao/botao_voltar" unique_id=1897015176]
+stream = ExtResource("7_135cf")

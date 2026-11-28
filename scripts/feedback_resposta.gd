@@ -1,0 +1,97 @@
+extends Control
+
+signal proxima_pergunta_solicitada
+signal sair_solicitado
+
+@onready var fundo_escuro: ColorRect = $ColorRect
+@onready var arte_fundo: TextureRect = $TextureRect
+@onready var label_feedback: Label = $feedback
+@onready var label_tempo: Label = $tempo
+@onready var box_botoes: HBoxContainer = $HBoxContainer
+
+@onready var botao_sair: BaseButton = $HBoxContainer/botao_sair
+@onready var botao_explicacao: BaseButton = $HBoxContainer/botao_explicacao
+@onready var botao_proxima: BaseButton = $HBoxContainer/botao_proxima
+
+@onready var painel_explicacao: Control = $"explicação"
+@onready var imagem_explicacao: TextureRect = $"explicação/TextureRect"
+@onready var botao_voltar: BaseButton = $"explicacao/botao_voltar"
+
+var _caminho_imagem: String = ""
+var _explicacao_vista: bool = false
+
+func _ready() -> void:
+	visible = false
+	if painel_explicacao:
+		painel_explicacao.visible = false
+		
+	if botao_sair:
+		botao_sair.pressed.connect(_on_botao_sair_pressed)
+	if botao_explicacao:
+		botao_explicacao.pressed.connect(_on_botao_explicacao_pressed)
+	if botao_proxima:
+		botao_proxima.pressed.connect(_on_botao_proxima_pressed)
+	if botao_voltar:
+		botao_voltar.pressed.connect(_on_botao_voltar_pressed)
+
+func abrir(acertou: bool, tempo_gasto: float, caminho_imagem: String) -> void:
+	_caminho_imagem = caminho_imagem
+	_explicacao_vista = false
+	
+	_alternar_visibilidade_explicacao(false)
+	
+	if label_feedback:
+		label_feedback.text = "ACERTOU!" if acertou else "ERROU!"
+		
+	if label_tempo:
+		label_tempo.text = "TEMPO: %.1fs" % tempo_gasto
+		
+	# Se acertou, próxima já libera; se errou, fica bloqueada até ver a explicação
+	_set_proxima_habilitada(acertou)
+	
+	visible = true
+
+func _alternar_visibilidade_explicacao(mostrando_explicacao: bool) -> void:
+	if painel_explicacao:
+		painel_explicacao.visible = mostrando_explicacao
+		
+	# Esconde os elementos da tela principal de feedback enquanto vê a imagem
+	var mostrar_feedback := not mostrando_explicacao
+	if arte_fundo:
+		arte_fundo.visible = mostrar_feedback
+	if label_feedback:
+		label_feedback.visible = mostrar_feedback
+	if label_tempo:
+		label_tempo.visible = mostrar_feedback
+	if box_botoes:
+		box_botoes.visible = mostrar_feedback
+
+func _set_proxima_habilitada(habilitada: bool) -> void:
+	if not botao_proxima:
+		return
+	botao_proxima.disabled = not habilitada
+	botao_proxima.modulate.a = 1.0 if habilitada else 0.45
+
+func _on_botao_explicacao_pressed() -> void:
+	if imagem_explicacao:
+		if _caminho_imagem != "" and ResourceLoader.exists(_caminho_imagem):
+			imagem_explicacao.texture = load(_caminho_imagem)
+		else:
+			imagem_explicacao.texture = null
+			
+	_alternar_visibilidade_explicacao(true)
+	_explicacao_vista = true
+
+func _on_botao_voltar_pressed() -> void:
+	_alternar_visibilidade_explicacao(false)
+	if _explicacao_vista:
+		_set_proxima_habilitada(true)
+
+func _on_botao_proxima_pressed() -> void:
+	if botao_proxima and botao_proxima.disabled:
+		return
+	visible = false
+	proxima_pergunta_solicitada.emit()
+
+func _on_botao_sair_pressed() -> void:
+	sair_solicitado.emit()

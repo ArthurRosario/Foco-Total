@@ -12,6 +12,7 @@
 [ext_resource type="AudioStream" uid="uid://b5pbkvjy21q8i" path="res://audio/audio_ui/click3.ogg" id="9_wn81g"]
 [ext_resource type="Texture2D" uid="uid://c7p7ck05vjwxc" path="res://Foco Total/botão3.png" id="10_bklk8"]
 [ext_resource type="PackedScene" uid="uid://qrlgswc2sunl" path="res://cenas/menu_pause.tscn" id="12_v173p"]
+[ext_resource type="PackedScene" uid="uid://16c6pchniuno" path="res://cenas/feedback_resposta.tscn" id="13_shmf0"]
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_fei1k"]
 
@@ -111,10 +112,10 @@ vertical_alignment = 1
 
 [node name="numero_pergunta" type="TextureRect" parent="fundo" unique_id=1292802403]
 layout_mode = 1
-offset_left = 20.0
-offset_top = 20.0
-offset_right = 370.0
-offset_bottom = 220.0
+offset_left = 56.0
+offset_top = 50.0
+offset_right = 337.0
+offset_bottom = 192.0
 texture = ExtResource("6_7cmv0")
 expand_mode = 1
 
@@ -186,12 +187,12 @@ theme_override_font_sizes/font_size = 30
 button_group = SubResource("ButtonGroup_fei1k")
 
 [node name="botao_pause" type="TextureButton" parent="." unique_id=165222614]
-custom_minimum_size = Vector2(300, 200)
+custom_minimum_size = Vector2(250, 100)
 layout_mode = 0
-offset_left = 1490.0
-offset_top = 20.0
-offset_right = 1890.0
-offset_bottom = 220.0
+offset_left = 1590.0
+offset_top = 62.0
+offset_right = 1840.0
+offset_bottom = 162.0
 texture_normal = ExtResource("7_fei1k")
 ignore_texture_size = true
 stretch_mode = 0
@@ -228,6 +229,7 @@ text = "TIMER: 10:30"
 horizontal_alignment = 1
 
 [node name="botaoConfirmar" type="TextureButton" parent="." unique_id=1074067143]
+visible = false
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -268,6 +270,10 @@ vertical_alignment = 1
 stream = ExtResource("9_wn81g")
 
 [node name="menu_pause" parent="." unique_id=1155777422 instance=ExtResource("12_v173p")]
+visible = false
+layout_mode = 1
+
+[node name="feedback_resposta" parent="." unique_id=353336640 instance=ExtResource("13_shmf0")]
 visible = false
 layout_mode = 1
 
