@@ -2,7 +2,6 @@ extends Control
 
 const CENA_MODOS = "res://cenas/selecao_modos.tscn" 
 const CENA_CREDITOS = "res://cenas/creditos.tscn"
-@onready var animation_player = $AnimationPlayer
 @onready var color = $ColorRect
 
 func _ready() -> void:
