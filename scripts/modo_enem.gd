@@ -5,6 +5,7 @@ var indice_atual: int = 0
 var tempo_decorrido: float = 0.0
 var jogo_pausado: bool = false
 var aguardando_feedback: bool = false
+var historico_respostas: Array = []
 
 @onready var box_alternativas: VBoxContainer = $boxAlternativas
 @onready var label_timer: Label = $timer
@@ -14,6 +15,7 @@ var aguardando_feedback: bool = false
 @onready var botao_pause: TextureButton = $botao_pause
 @onready var botao_confirmar: TextureButton = $botaoConfirmar
 @onready var feedback_resposta: Control = $feedback_resposta
+
 
 func _ready() -> void:
 	carregar_json()
@@ -53,7 +55,8 @@ func carregar_pergunta() -> void:
 	var q = perguntas[indice_atual]
 	
 	if label_numero:
-		label_numero.text = "PERGUNTA " + str(q["numero"])
+		var num_int := int(float(str(q["numero"])))
+		label_numero.text = "QUESTÃO " + str(num_int)
 		
 	if label_enunciado:
 		label_enunciado.text = q["enunciado"]
@@ -117,8 +120,18 @@ func _on_btn_confirmar_pressed() -> void:
 	var acertou = (alternativa_escolhida == q["resposta_correta"])
 	var imagem_path: String = str(q.get("explicacao_imagem", ""))
 	
+	var numero_limpo := int(float(str(q.get("numero", indice_atual + 1))))
+	
+	historico_respostas.append({
+		"numero": numero_limpo,
+		"tempo": tempo_decorrido,
+		"acertou": acertou
+	})
+	
+	var eh_ultima := (indice_atual == 4) or (indice_atual >= perguntas.size() - 1)
+	
 	if feedback_resposta:
-		feedback_resposta.abrir(acertou, tempo_decorrido, imagem_path)
+		feedback_resposta.abrir(acertou, tempo_decorrido, imagem_path, eh_ultima, historico_respostas)
 
 func _on_proxima_pergunta_solicitada() -> void:
 	indice_atual += 1
