@@ -2,6 +2,7 @@ extends Control
 
 const MENU_PRINCIPAL = "res://cenas/menu_principal.tscn" 
 const MODO_ENEM = "res://cenas/modo_enem.tscn"
+const MODO_NORMAL = "res://cenas/modo_normal.tscn"
 @onready var color = $ColorRect
 
 func _ready() -> void:
@@ -13,7 +14,7 @@ func _ready() -> void:
 	color.visible = false
 
 func _on_botao_normal_pressed() -> void:
-	pass # Replace with function body.
+	fazer_fade_out(MODO_NORMAL)
 
 func _on_botao_enem_pressed() -> void:
 	fazer_fade_out(MODO_ENEM)

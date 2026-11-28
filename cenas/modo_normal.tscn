@@ -1,0 +1,281 @@
+[gd_scene format=3 uid="uid://cphmkxxsudp8e"]
+
+[ext_resource type="Script" uid="uid://eoybi0l2u55f" path="res://scripts/modo_normal.gd" id="1_u2oj0"]
+[ext_resource type="Texture2D" uid="uid://dvu5hyn26xvwq" path="res://Foco Total/fundo2.png" id="2_u2oj0"]
+[ext_resource type="Texture2D" uid="uid://7b4p56pjdy0" path="res://Foco Total/asset2.png" id="3_gdk27"]
+[ext_resource type="Texture2D" uid="uid://bqd75y1nti07w" path="res://Foco Total/asset1.png" id="4_i3doy"]
+[ext_resource type="Texture2D" uid="uid://cmlbfekc6xtsp" path="res://Foco Total/asset4.png" id="5_345wh"]
+[ext_resource type="FontFile" uid="uid://dpj1qbf5fnq76" path="res://fonts/Zen_Dots/ZenDots-Regular.ttf" id="6_5qlvp"]
+[ext_resource type="Texture2D" uid="uid://bqt0trv0lch4h" path="res://Foco Total/asset3.png" id="7_dph2k"]
+[ext_resource type="Texture2D" uid="uid://b42kllgsfgg3h" path="res://Foco Total/Botão1.png" id="8_doiyt"]
+[ext_resource type="Script" uid="uid://h0wnicyhhyh5" path="res://scripts/script_vbbotao.gd" id="9_vg1du"]
+[ext_resource type="AudioStream" uid="uid://b5pbkvjy21q8i" path="res://audio/audio_ui/click3.ogg" id="10_jb78m"]
+[ext_resource type="Texture2D" uid="uid://c7p7ck05vjwxc" path="res://Foco Total/botão3.png" id="11_spqo0"]
+[ext_resource type="PackedScene" uid="uid://qrlgswc2sunl" path="res://cenas/menu_pause.tscn" id="12_mtui6"]
+[ext_resource type="PackedScene" uid="uid://16c6pchniuno" path="res://cenas/feedback_resposta.tscn" id="13_s6vy7"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_fei1k"]
+
+[node name="modo_normal" type="Control" unique_id=1189886011]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_u2oj0")
+
+[node name="fundo" type="TextureRect" parent="." unique_id=842684836]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_u2oj0")
+expand_mode = 1
+
+[node name="pergunta" type="TextureRect" parent="fundo" unique_id=411927227]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_gdk27")
+expand_mode = 1
+
+[node name="escrita" type="TextureRect" parent="fundo/pergunta" unique_id=251962025]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -800.0
+offset_right = 800.0
+offset_bottom = 800.0
+grow_horizontal = 2
+texture = ExtResource("4_i3doy")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="fundo/pergunta/escrita" unique_id=445668072]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 45.0
+offset_top = 178.0
+offset_right = -45.0
+offset_bottom = -120.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+uppercase = true
+
+[node name="modo" type="TextureRect" parent="fundo" unique_id=1313217673]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -470.0
+offset_top = -270.0
+offset_right = 74.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("5_345wh")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="fundo/modo" unique_id=991663803]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_top = 40.0
+offset_right = 50.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_5qlvp")
+theme_override_font_sizes/font_size = 56
+text = "MODO
+NORMAL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="numero_pergunta" type="TextureRect" parent="fundo" unique_id=1292802403]
+layout_mode = 1
+offset_left = 56.0
+offset_top = 50.0
+offset_right = 337.0
+offset_bottom = 192.0
+texture = ExtResource("7_dph2k")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="fundo/numero_pergunta" unique_id=354645396]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_5qlvp")
+theme_override_font_sizes/font_size = 35
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="boxAlternativas" type="VBoxContainer" parent="." unique_id=1948493241]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.021000002
+anchor_bottom = 0.037
+offset_left = 205.0
+offset_top = 680.0
+offset_right = 1674.68
+offset_bottom = 933.04
+
+[node name="CheckBoxA" type="CheckBox" parent="boxAlternativas" unique_id=1908922300]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 1, 0, 1)
+theme_override_colors/font_hover_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+button_group = SubResource("ButtonGroup_fei1k")
+
+[node name="CheckBoxB" type="CheckBox" parent="boxAlternativas" unique_id=1470316587]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 1, 0, 1)
+theme_override_colors/font_hover_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+button_group = SubResource("ButtonGroup_fei1k")
+
+[node name="CheckBoxC" type="CheckBox" parent="boxAlternativas" unique_id=1038126141]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 1, 0, 1)
+theme_override_colors/font_hover_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+button_group = SubResource("ButtonGroup_fei1k")
+
+[node name="CheckBoxD" type="CheckBox" parent="boxAlternativas" unique_id=1730615057]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 1, 0, 1)
+theme_override_colors/font_hover_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+button_group = SubResource("ButtonGroup_fei1k")
+
+[node name="CheckBoxE" type="CheckBox" parent="boxAlternativas" unique_id=1225908149]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 1, 0, 1)
+theme_override_colors/font_hover_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+button_group = SubResource("ButtonGroup_fei1k")
+
+[node name="botao_pause" type="TextureButton" parent="." unique_id=165222614]
+custom_minimum_size = Vector2(250, 100)
+layout_mode = 0
+offset_left = 1590.0
+offset_top = 62.0
+offset_right = 1840.0
+offset_bottom = 162.0
+texture_normal = ExtResource("8_doiyt")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("9_vg1du")
+
+[node name="Label" type="Label" parent="botao_pause" unique_id=939785743]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_5qlvp")
+theme_override_font_sizes/font_size = 40
+text = "PAUSAR"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="botao_pause" unique_id=2041171929]
+stream = ExtResource("10_jb78m")
+
+[node name="timer" type="Label" parent="." unique_id=490626940]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 0
+offset_left = 742.0
+offset_top = 78.0
+offset_right = 1142.0
+offset_bottom = 178.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_5qlvp")
+theme_override_font_sizes/font_size = 40
+text = "TIMER: 10:30"
+horizontal_alignment = 1
+
+[node name="botaoConfirmar" type="TextureButton" parent="." unique_id=1074067143]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -225.0
+offset_right = 150.0
+offset_bottom = -25.0
+grow_horizontal = 2
+grow_vertical = 0
+rotation = 0.2443461
+texture_normal = ExtResource("11_spqo0")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("9_vg1du")
+
+[node name="Label" type="Label" parent="botaoConfirmar" unique_id=343363567]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -18.217169
+offset_top = 42.67476
+offset_right = -18.217163
+offset_bottom = 42.67476
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.2443461
+theme_override_fonts/font = ExtResource("6_5qlvp")
+theme_override_font_sizes/font_size = 30
+text = "CONFIRMAR"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="botaoConfirmar" unique_id=634489485]
+stream = ExtResource("10_jb78m")
+
+[node name="menu_pause" parent="." unique_id=1155777422 instance=ExtResource("12_mtui6")]
+visible = false
+layout_mode = 1
+
+[node name="feedback_resposta" parent="." unique_id=353336640 instance=ExtResource("13_s6vy7")]
+visible = false
+layout_mode = 1
+
+[connection signal="pressed" from="botao_pause" to="." method="_on_botao_pause_pressed"]
+[connection signal="pressed" from="botaoConfirmar" to="." method="_on_botao_confirmar_pressed"]
