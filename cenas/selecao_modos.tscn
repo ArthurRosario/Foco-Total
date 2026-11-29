@@ -3,12 +3,12 @@
 [ext_resource type="Texture2D" uid="uid://08kjh2lgrxmk" path="res://Foco Total/tela_modo_de_jogo.png" id="1_ct3xj"]
 [ext_resource type="Script" uid="uid://c4x62qmpkrr6i" path="res://scripts/selecao_modos.gd" id="1_f75v7"]
 [ext_resource type="Texture2D" uid="uid://c7p7ck05vjwxc" path="res://Foco Total/botão3.png" id="2_cxlek"]
-[ext_resource type="FontFile" uid="uid://dpj1qbf5fnq76" path="res://fonts/Zen_Dots/ZenDots-Regular.ttf" id="3_f75v7"]
 [ext_resource type="Texture2D" uid="uid://dpk1xgwahou0p" path="res://Foco Total/botão2.png" id="4_53uq6"]
 [ext_resource type="Script" uid="uid://h0wnicyhhyh5" path="res://scripts/script_vbbotao.gd" id="4_thkr7"]
-[ext_resource type="FontFile" uid="uid://bekolxepujtd5" path="res://fonts/Rubik_Glitch/RubikGlitch-Regular.ttf" id="5_thkr7"]
+[ext_resource type="FontFile" uid="uid://isfooq1a17ne" path="res://fonts/Nerko_One/NerkoOne-Regular.ttf" id="5_thkr7"]
 [ext_resource type="Texture2D" uid="uid://b64pxto3slom8" path="res://Foco Total/botão_voltar.png" id="6_cxlek"]
 [ext_resource type="AudioStream" uid="uid://b5pbkvjy21q8i" path="res://audio/audio_ui/click3.ogg" id="6_thkr7"]
+[ext_resource type="FontFile" uid="uid://y52xui2v06yw" path="res://fonts/Cabin_Sketch/CabinSketch-Regular.ttf" id="8_hdcit"]
 
 [node name="selecao_modos" type="Control" unique_id=726615456]
 layout_mode = 3
@@ -59,8 +59,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("3_f75v7")
-theme_override_font_sizes/font_size = 35
+theme_override_fonts/font = ExtResource("5_thkr7")
+theme_override_font_sizes/font_size = 52
 text = "MODO NORMAL"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -85,8 +85,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("3_f75v7")
-theme_override_font_sizes/font_size = 40
+theme_override_fonts/font = ExtResource("5_thkr7")
+theme_override_font_sizes/font_size = 68
 text = "MODO ENEM"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -102,8 +102,8 @@ offset_top = 146.0
 offset_right = 1547.0
 offset_bottom = 433.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5_thkr7")
-theme_override_font_sizes/font_size = 80
+theme_override_fonts/font = ExtResource("8_hdcit")
+theme_override_font_sizes/font_size = 93
 text = "ESCOLHA O MODO DE JOGO"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -128,8 +128,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("3_f75v7")
-theme_override_font_sizes/font_size = 61
+theme_override_fonts/font = ExtResource("5_thkr7")
+theme_override_font_sizes/font_size = 70
 text = "VOLTAR"
 horizontal_alignment = 1
 vertical_alignment = 1

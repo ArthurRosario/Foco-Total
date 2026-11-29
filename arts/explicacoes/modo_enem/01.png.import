@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bn0nhranbc0wa"
-path="res://.godot/imported/01.jpg-4a59c113a8f8d77e29d2725fef7aab46.ctex"
+uid="uid://bnoc7fnekqexc"
+path="res://.godot/imported/01.png-de2d59d7849248fba63ebd3f423b9483.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://arts/explicacoes/modo_enem/01.jpg"
-dest_files=["res://.godot/imported/01.jpg-4a59c113a8f8d77e29d2725fef7aab46.ctex"]
+source_file="res://arts/explicacoes/modo_enem/01.png"
+dest_files=["res://.godot/imported/01.png-de2d59d7849248fba63ebd3f423b9483.ctex"]
 
 [params]
 

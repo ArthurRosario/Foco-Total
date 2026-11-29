@@ -3,11 +3,12 @@
 [ext_resource type="Script" uid="uid://dr2vg306l4jhn" path="res://scripts/creditos.gd" id="1_f7osg"]
 [ext_resource type="Texture2D" uid="uid://dtmjl1er71b3y" path="res://Foco Total/tela_creditos.png" id="2_rdysq"]
 [ext_resource type="Texture2D" uid="uid://b64pxto3slom8" path="res://Foco Total/botão_voltar.png" id="3_0bxsp"]
-[ext_resource type="FontFile" uid="uid://dpj1qbf5fnq76" path="res://fonts/Zen_Dots/ZenDots-Regular.ttf" id="3_itarq"]
 [ext_resource type="Script" uid="uid://h0wnicyhhyh5" path="res://scripts/script_vbbotao.gd" id="4_hliiw"]
 [ext_resource type="Texture2D" uid="uid://d4if0ci6iuc0o" path="res://Foco Total/Logo Centro Universitário META.png" id="5_hliiw"]
+[ext_resource type="FontFile" uid="uid://isfooq1a17ne" path="res://fonts/Nerko_One/NerkoOne-Regular.ttf" id="5_r2w5d"]
 [ext_resource type="Texture2D" uid="uid://duqywgn0owiui" path="res://icon.svg" id="6_a1hbf"]
 [ext_resource type="AudioStream" uid="uid://b5pbkvjy21q8i" path="res://audio/audio_ui/click3.ogg" id="6_r2w5d"]
+[ext_resource type="FontFile" uid="uid://y52xui2v06yw" path="res://fonts/Cabin_Sketch/CabinSketch-Regular.ttf" id="7_64e61"]
 
 [node name="creditos" type="Control" unique_id=362353082]
 layout_mode = 3
@@ -48,8 +49,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("3_itarq")
-theme_override_font_sizes/font_size = 61
+theme_override_fonts/font = ExtResource("5_r2w5d")
+theme_override_font_sizes/font_size = 75
 text = "VOLTAR"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -66,8 +67,8 @@ offset_right = 1685.0
 offset_bottom = 667.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_constants/paragraph_spacing = -3
-theme_override_fonts/font = ExtResource("3_itarq")
-theme_override_font_sizes/font_size = 47
+theme_override_fonts/font = ExtResource("7_64e61")
+theme_override_font_sizes/font_size = 63
 text = "CRÉDITOS:
 AARON MATHEUS DE OLIVEIRA CAVALCANTE
 ANTHONY KAUAN SILVA OLIVEIRA

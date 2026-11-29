@@ -4,10 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://8rxn871rtr8y" path="res://Foco Total/Tela_inicial.png" id="2_eyjon"]
 [ext_resource type="Texture2D" uid="uid://b42kllgsfgg3h" path="res://Foco Total/Botão1.png" id="3_6ro21"]
 [ext_resource type="Script" uid="uid://h0wnicyhhyh5" path="res://scripts/script_vbbotao.gd" id="3_0330o"]
-[ext_resource type="FontFile" uid="uid://dpj1qbf5fnq76" path="res://fonts/Zen_Dots/ZenDots-Regular.ttf" id="4_0330o"]
+[ext_resource type="FontFile" uid="uid://isfooq1a17ne" path="res://fonts/Nerko_One/NerkoOne-Regular.ttf" id="5_po728"]
 [ext_resource type="Texture2D" uid="uid://d4if0ci6iuc0o" path="res://Foco Total/Logo Centro Universitário META.png" id="5_sw1c2"]
-[ext_resource type="FontFile" uid="uid://bekolxepujtd5" path="res://fonts/Rubik_Glitch/RubikGlitch-Regular.ttf" id="6_6ro21"]
 [ext_resource type="AudioStream" uid="uid://b5pbkvjy21q8i" path="res://audio/audio_ui/click3.ogg" id="6_sw1c2"]
+[ext_resource type="FontFile" uid="uid://dwip7cp4dyavu" path="res://fonts/Finger_Paint/FingerPaint-Regular.ttf" id="8_bjdft"]
 
 [node name="menu_principal" type="Control" unique_id=2137703668]
 layout_mode = 3
@@ -61,8 +61,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("4_0330o")
-theme_override_font_sizes/font_size = 55
+theme_override_fonts/font = ExtResource("5_po728")
+theme_override_font_sizes/font_size = 71
 text = "INICIAR"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -91,8 +91,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("4_0330o")
-theme_override_font_sizes/font_size = 40
+theme_override_fonts/font = ExtResource("5_po728")
+theme_override_font_sizes/font_size = 61
 text = "CRÉDITOS"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -120,8 +120,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("4_0330o")
-theme_override_font_sizes/font_size = 55
+theme_override_fonts/font = ExtResource("5_po728")
+theme_override_font_sizes/font_size = 71
 text = "SAIR"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -153,7 +153,7 @@ offset_top = 159.0
 offset_right = 1432.0
 offset_bottom = 423.0
 theme_override_colors/font_color = Color(0, 0, 1, 1)
-theme_override_fonts/font = ExtResource("6_6ro21")
+theme_override_fonts/font = ExtResource("8_bjdft")
 theme_override_font_sizes/font_size = 140
 text = "FOCO TOTAL"
 horizontal_alignment = 1

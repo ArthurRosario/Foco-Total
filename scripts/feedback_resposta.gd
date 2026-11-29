@@ -68,7 +68,7 @@ func abrir(
 	if label_feedback:
 		label_feedback.text = "ACERTOU!" if acertou else "ERROU!"
 	if label_tempo:
-		label_tempo.text = "TEMPO: %.1fs" % tempo_gasto
+		label_tempo.text = "TEMPO: %.1f s" % tempo_gasto
 	if label_botao_proxima:
 		label_botao_proxima.text = "FINALIZAR" if _eh_ultima_pergunta else "PRÓXIMA"
 		
@@ -125,7 +125,7 @@ func _formatar_tempo_mm_ss(segundos_totais: float) -> String:
 	var total_seg: int = max(0, int(round(segundos_totais)))
 	var minutos: int = int(total_seg / 60.0)
 	var segundos: int = total_seg % 60
-	return "%02d:%02d s" % [minutos, segundos]
+	return "%02d:%02d" % [minutos, segundos]
 
 func _mostrar_resumo_final() -> void:
 	if arte_fundo:

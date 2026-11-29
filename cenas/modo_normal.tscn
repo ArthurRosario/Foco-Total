@@ -5,9 +5,11 @@
 [ext_resource type="Texture2D" uid="uid://7b4p56pjdy0" path="res://Foco Total/asset2.png" id="3_gdk27"]
 [ext_resource type="Texture2D" uid="uid://bqd75y1nti07w" path="res://Foco Total/asset1.png" id="4_i3doy"]
 [ext_resource type="Texture2D" uid="uid://cmlbfekc6xtsp" path="res://Foco Total/asset4.png" id="5_345wh"]
-[ext_resource type="FontFile" uid="uid://dpj1qbf5fnq76" path="res://fonts/Zen_Dots/ZenDots-Regular.ttf" id="6_5qlvp"]
 [ext_resource type="Texture2D" uid="uid://bqt0trv0lch4h" path="res://Foco Total/asset3.png" id="7_dph2k"]
+[ext_resource type="FontFile" uid="uid://clx6ysijhnfrj" path="res://fonts/Cabin_Sketch/CabinSketch-Bold.ttf" id="7_i3doy"]
+[ext_resource type="FontFile" uid="uid://isfooq1a17ne" path="res://fonts/Nerko_One/NerkoOne-Regular.ttf" id="8_6k1ax"]
 [ext_resource type="Texture2D" uid="uid://b42kllgsfgg3h" path="res://Foco Total/Botão1.png" id="8_doiyt"]
+[ext_resource type="FontFile" uid="uid://btgxd5bbybada" path="res://fonts/Trade_Winds/TradeWinds-Regular.ttf" id="9_345wh"]
 [ext_resource type="Script" uid="uid://h0wnicyhhyh5" path="res://scripts/script_vbbotao.gd" id="9_vg1du"]
 [ext_resource type="AudioStream" uid="uid://b5pbkvjy21q8i" path="res://audio/audio_ui/click3.ogg" id="10_jb78m"]
 [ext_resource type="Texture2D" uid="uid://c7p7ck05vjwxc" path="res://Foco Total/botão3.png" id="11_spqo0"]
@@ -62,14 +64,15 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 45.0
+offset_left = 71.0
 offset_top = 178.0
 offset_right = -45.0
 offset_bottom = -120.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("8_6k1ax")
+theme_override_font_sizes/font_size = 40
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
@@ -103,8 +106,8 @@ offset_bottom = 40.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("6_5qlvp")
-theme_override_font_sizes/font_size = 56
+theme_override_fonts/font = ExtResource("7_i3doy")
+theme_override_font_sizes/font_size = 68
 text = "MODO
 NORMAL"
 horizontal_alignment = 1
@@ -126,8 +129,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("6_5qlvp")
-theme_override_font_sizes/font_size = 35
+theme_override_fonts/font = ExtResource("9_345wh")
+theme_override_font_sizes/font_size = 41
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -140,6 +143,7 @@ offset_left = 205.0
 offset_top = 680.0
 offset_right = 1674.68
 offset_bottom = 933.04
+theme_override_constants/separation = -2
 
 [node name="CheckBoxA" type="CheckBox" parent="boxAlternativas" unique_id=1908922300]
 layout_mode = 2
@@ -147,7 +151,8 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 1, 0, 1)
 theme_override_colors/font_hover_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("8_6k1ax")
+theme_override_font_sizes/font_size = 50
 button_group = SubResource("ButtonGroup_fei1k")
 
 [node name="CheckBoxB" type="CheckBox" parent="boxAlternativas" unique_id=1470316587]
@@ -156,7 +161,8 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 1, 0, 1)
 theme_override_colors/font_hover_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("8_6k1ax")
+theme_override_font_sizes/font_size = 50
 button_group = SubResource("ButtonGroup_fei1k")
 
 [node name="CheckBoxC" type="CheckBox" parent="boxAlternativas" unique_id=1038126141]
@@ -165,7 +171,8 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 1, 0, 1)
 theme_override_colors/font_hover_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("8_6k1ax")
+theme_override_font_sizes/font_size = 50
 button_group = SubResource("ButtonGroup_fei1k")
 
 [node name="CheckBoxD" type="CheckBox" parent="boxAlternativas" unique_id=1730615057]
@@ -174,7 +181,8 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 1, 0, 1)
 theme_override_colors/font_hover_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("8_6k1ax")
+theme_override_font_sizes/font_size = 50
 button_group = SubResource("ButtonGroup_fei1k")
 
 [node name="CheckBoxE" type="CheckBox" parent="boxAlternativas" unique_id=1225908149]
@@ -183,7 +191,8 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 1, 0, 1)
 theme_override_colors/font_hover_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("8_6k1ax")
+theme_override_font_sizes/font_size = 50
 button_group = SubResource("ButtonGroup_fei1k")
 
 [node name="botao_pause" type="TextureButton" parent="." unique_id=165222614]
@@ -205,8 +214,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("6_5qlvp")
-theme_override_font_sizes/font_size = 40
+theme_override_fonts/font = ExtResource("8_6k1ax")
+theme_override_font_sizes/font_size = 56
 text = "PAUSAR"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -223,9 +232,8 @@ offset_top = 78.0
 offset_right = 1142.0
 offset_bottom = 178.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("6_5qlvp")
-theme_override_font_sizes/font_size = 40
-text = "TIMER: 10:30"
+theme_override_fonts/font = ExtResource("8_6k1ax")
+theme_override_font_sizes/font_size = 69
 horizontal_alignment = 1
 
 [node name="botaoConfirmar" type="TextureButton" parent="." unique_id=1074067143]
@@ -260,8 +268,8 @@ offset_bottom = 42.67476
 grow_horizontal = 2
 grow_vertical = 2
 rotation = -0.2443461
-theme_override_fonts/font = ExtResource("6_5qlvp")
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("8_6k1ax")
+theme_override_font_sizes/font_size = 50
 text = "CONFIRMAR"
 horizontal_alignment = 1
 vertical_alignment = 1

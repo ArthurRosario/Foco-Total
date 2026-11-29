@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://b42kllgsfgg3h" path="res://Foco Total/Botão1.png" id="4_ulkig"]
 [ext_resource type="Script" uid="uid://h0wnicyhhyh5" path="res://scripts/script_vbbotao.gd" id="5_lcco0"]
 [ext_resource type="AudioStream" uid="uid://b5pbkvjy21q8i" path="res://audio/audio_ui/click3.ogg" id="7_135cf"]
-[ext_resource type="FontFile" uid="uid://dwip7cp4dyavu" path="res://fonts/Finger_Paint/FingerPaint-Regular.ttf" id="8_qtl6g"]
+[ext_resource type="FontFile" uid="uid://y52xui2v06yw" path="res://fonts/Cabin_Sketch/CabinSketch-Regular.ttf" id="8_qtl6g"]
 
 [node name="feedback_resposta" type="Control" unique_id=353336640]
 layout_mode = 3
@@ -51,21 +51,22 @@ offset_right = 1391.0
 offset_bottom = 501.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_d87xh")
-theme_override_font_sizes/font_size = 100
-text = "ACERTOU/ERROU"
+theme_override_font_sizes/font_size = 170
+text = "ERROU"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="tempo" type="Label" parent="." unique_id=319356800]
 layout_mode = 0
 offset_left = 412.0
-offset_top = 445.0
+offset_top = 501.0
 offset_right = 1391.0
 offset_bottom = 725.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 0.64705884)
 theme_override_fonts/font = ExtResource("3_ulkig")
-theme_override_font_sizes/font_size = 100
+theme_override_font_sizes/font_size = 113
 text = "TEMPO: 12:30s"
+horizontal_alignment = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1106864044]
 custom_minimum_size = Vector2(1234, 241)
@@ -91,8 +92,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("3_ulkig")
-theme_override_font_sizes/font_size = 60
-text = "sair"
+theme_override_font_sizes/font_size = 79
+text = "SAIR"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -115,8 +116,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("3_ulkig")
-theme_override_font_sizes/font_size = 60
-text = "Explicação"
+theme_override_font_sizes/font_size = 68
+text = "EXPLICAÇÃO"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -138,8 +139,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/paragraph_spacing = -26
 theme_override_fonts/font = ExtResource("3_ulkig")
-theme_override_font_sizes/font_size = 60
+theme_override_font_sizes/font_size = 68
 text = "Próxima
 Pergunta"
 horizontal_alignment = 1
@@ -233,12 +235,13 @@ offset_left = 373.0
 offset_top = 162.0
 offset_right = 928.0
 offset_bottom = 856.0
+theme_override_constants/separation = 40
 
 [node name="Resumo" type="Label" parent="resumo_final/VBoxContainer" unique_id=379200181]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("8_qtl6g")
-theme_override_font_sizes/font_size = 50
+theme_override_font_sizes/font_size = 60
 text = "Resumo:"
 
 [node name="TempoMed" type="Label" parent="resumo_final/VBoxContainer" unique_id=407364578]
@@ -258,10 +261,10 @@ text = "Tempo Total:"
 [node name="botao_menu" type="TextureButton" parent="resumo_final" unique_id=1313124369]
 custom_minimum_size = Vector2(400, 200)
 layout_mode = 0
-offset_left = 1133.0
-offset_top = 725.0
-offset_right = 1533.0
-offset_bottom = 925.0
+offset_left = 1124.0
+offset_top = 689.0
+offset_right = 1524.0
+offset_bottom = 889.0
 texture_normal = ExtResource("4_ulkig")
 ignore_texture_size = true
 stretch_mode = 0
