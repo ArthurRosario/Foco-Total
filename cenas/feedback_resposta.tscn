@@ -171,10 +171,10 @@ expand_mode = 1
 [node name="botao_voltar" type="TextureButton" parent="explicacao" unique_id=1981458604]
 custom_minimum_size = Vector2(400, 200)
 layout_mode = 0
-offset_left = 1504.0
-offset_top = 856.0
-offset_right = 1904.0
-offset_bottom = 1056.0
+offset_left = 1490.0
+offset_top = 27.0
+offset_right = 1890.0
+offset_bottom = 227.0
 texture_normal = ExtResource("4_ulkig")
 ignore_texture_size = true
 stretch_mode = 0
@@ -189,7 +189,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("3_ulkig")
 theme_override_font_sizes/font_size = 60
-text = "sair"
+text = "SAIR"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -197,6 +197,7 @@ vertical_alignment = 1
 stream = ExtResource("7_135cf")
 
 [node name="resumo_final" type="Control" parent="." unique_id=1630005319]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

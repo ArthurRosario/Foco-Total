@@ -9,6 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://b64pxto3slom8" path="res://Foco Total/botão_voltar.png" id="6_cxlek"]
 [ext_resource type="AudioStream" uid="uid://b5pbkvjy21q8i" path="res://audio/audio_ui/click3.ogg" id="6_thkr7"]
 [ext_resource type="FontFile" uid="uid://y52xui2v06yw" path="res://fonts/Cabin_Sketch/CabinSketch-Regular.ttf" id="8_hdcit"]
+[ext_resource type="Texture2D" uid="uid://2iu860hofjhh" path="res://Foco Total/post-it.png" id="10_jgan4"]
+[ext_resource type="FontFile" uid="uid://dwip7cp4dyavu" path="res://fonts/Finger_Paint/FingerPaint-Regular.ttf" id="11_noqoy"]
 
 [node name="selecao_modos" type="Control" unique_id=726615456]
 layout_mode = 3
@@ -137,6 +139,54 @@ metadata/_edit_lock_ = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="botao_voltar" unique_id=77758486]
 stream = ExtResource("6_thkr7")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=47298354]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 476.0
+offset_right = 587.0
+offset_bottom = 860.0
+texture = ExtResource("10_jgan4")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="TextureRect2" unique_id=604477249]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("11_noqoy")
+theme_override_font_sizes/font_size = 34
+text = "MODO NORMAL: Este modo contém perguntas que abordam temas simples baseadas em situações do cotidiano, para uma prática curta.
+"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1429526934]
+layout_mode = 0
+offset_left = 1296.0
+offset_top = 667.0
+offset_right = 1836.0
+offset_bottom = 1012.0
+texture = ExtResource("10_jgan4")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="TextureRect3" unique_id=2103744240]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("11_noqoy")
+theme_override_font_sizes/font_size = 34
+text = "MODO ENEM: Este modo contém questões retiradas das edições do ENEM desde 2019. Prepare-se para um desafio matemático!
+"
+horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=683412867]
 visible = false
