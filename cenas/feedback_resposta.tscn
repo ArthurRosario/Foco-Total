@@ -172,9 +172,9 @@ expand_mode = 1
 custom_minimum_size = Vector2(400, 200)
 layout_mode = 0
 offset_left = 1490.0
-offset_top = 27.0
+offset_top = 856.0
 offset_right = 1890.0
-offset_bottom = 227.0
+offset_bottom = 1056.0
 texture_normal = ExtResource("4_ulkig")
 ignore_texture_size = true
 stretch_mode = 0
@@ -192,6 +192,7 @@ theme_override_font_sizes/font_size = 60
 text = "SAIR"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_lock_ = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="explicacao/botao_voltar" unique_id=1897015176]
 stream = ExtResource("7_135cf")
